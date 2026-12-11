@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#140a24">
+<title>لوما · تحميل التطبيق</title>
+<style>
+  :root{
+    --bg:#0f0718; --card:#1a0a2e; --line:hsl(270 18% 22%);
+    --text:#f6f2ff; --muted:hsl(270 12% 68%);
+    --grad:linear-gradient(135deg,hsl(270 80% 60%),hsl(280 100% 65%));
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100dvh; display:flex; align-items:center; justify-content:center;
+    background:radial-gradient(120% 80% at 50% 0%, #2a1245 0%, var(--bg) 60%, #07030d 100%);
+    color:var(--text);
+    font-family:"Segoe UI","Noto Kufi Arabic","Noto Sans Arabic",Tahoma,system-ui,sans-serif;
+    padding:28px 18px;
+  }
+  .wrap{width:100%; max-width:430px}
+  .card{
+    background:linear-gradient(180deg, rgba(42,18,69,.85), rgba(20,10,36,.92));
+    border:1px solid var(--line); border-radius:28px; padding:30px 22px 24px;
+    box-shadow:0 24px 60px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.04);
+    text-align:center;
+  }
+  .logo{
+    width:86px;height:86px;border-radius:26px;margin:0 auto 18px;
+    background:var(--grad); display:flex;align-items:center;justify-content:center;
+    box-shadow:0 0 40px hsl(270 80% 60% / .45);
+  }
+  .logo svg{width:44px;height:44px}
+  h1{font-size:30px;margin:0 0 6px;letter-spacing:.2px}
+  .sub{color:var(--muted);font-size:14.5px;margin:0 0 24px;line-height:1.7}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    width:100%;padding:17px 20px;border-radius:20px;border:0;
+    background:var(--grad); color:#fff; font-size:17.5px; font-weight:800;
+    text-decoration:none; font-family:inherit; cursor:pointer;
+    box-shadow:0 12px 30px hsl(275 85% 55% / .35);
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn svg{width:22px;height:22px}
+  .meta{color:var(--muted);font-size:12.5px;margin:12px 0 26px}
+  .steps{text-align:right;border-top:1px solid var(--line);padding-top:20px;margin-top:6px}
+  .steps h2{font-size:15px;margin:0 0 14px;color:#e9dfff}
+  .step{display:flex;gap:11px;margin-bottom:14px;align-items:flex-start}
+  .num{
+    flex:0 0 26px;height:26px;border-radius:9px;background:hsl(270 40% 22%);
+    color:#d9c9ff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;
+    margin-top:1px;
+  }
+  .step p{margin:0;font-size:13.5px;line-height:1.75;color:#e6dcf7}
+  .step b{color:#fff}
+  .note{
+    background:hsl(270 35% 15%); border:1px solid var(--line); border-radius:16px;
+    padding:13px 14px; font-size:12.8px; line-height:1.75; color:#d8cbf0; margin:18px 0 0; text-align:right;
+  }
+  footer{margin-top:22px;color:hsl(270 10% 52%);font-size:12px;text-align:center;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/>
+      </svg>
+    </div>
+    <h1>لوما</h1>
+    <p class="sub">فيديوهات، ريلز، ومحادثات في مكان واحد.<br>حمّل التطبيق على هاتفك.</p>
+
+    <a class="btn" href="https://github.com/mmdd39767-jpg/luma-download/releases/latest/download/luma-latest.apk" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/>
+      </svg>
+      تحميل التطبيق
+    </a>
+    <p class="meta">ملف APK · أندرويد · ‎15 ميجابايت</p>
+
+    <div class="steps">
+      <h2>خطوتان قبل التثبيت</h2>
+      <div class="step">
+        <span class="num">١</span>
+        <p>إذا كانت نسخة قديمة من <b>لوما</b> مثبّتة على هاتفك، <b>احذفها أولاً</b>. النسخة الجديدة موقّعة بمفتاح مختلف، وأندرويد يرفض تثبيتها فوق القديمة.</p>
+      </div>
+      <div class="step">
+        <span class="num">٢</span>
+        <p>افتح الملف الذي حمّلته، وإذا ظهر تحذير اختر <b>«السماح بالتثبيت من هذا المصدر»</b> ثم <b>تثبيت</b>. بيانات حسابك محفوظة على السيرفر، فحذف النسخة القديمة لا يضيّع شيئاً.</p>
+      </div>
+      <div class="note">عند أول تشغيل سيعرض التطبيق تحديثاً جديداً، اضغط <b>«تحديث الآن»</b> ليعمل بأحدث إصدار.</div>
+    </div>
+  </div>
+  <footer>أندرويد فقط · لا توجد نسخة لأيفون</footer>
+</div>
+</body>
+</html>
