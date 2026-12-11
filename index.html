@@ -4,71 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#140a24">
-<title>لوما · تحميل التطبيق</title>
+<title>لوما</title>
 <style>
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
   body{
     min-height:100dvh;
+    display:flex;align-items:center;justify-content:center;
     background:radial-gradient(120% 70% at 50% 0%, #2a1245 0%, #120820 55%, #07030d 100%);
     color:#f6f2ff;
     font-family:"Segoe UI","Noto Kufi Arabic","Noto Sans Arabic",Tahoma,system-ui,sans-serif;
     -webkit-font-smoothing:antialiased;
+    padding:40px 24px;
   }
-  .wrap{max-width:430px;margin:0 auto;padding:38px 22px 34px;text-align:center}
-  .kicker{font-size:11.5px;letter-spacing:2px;color:#8f7fb0;margin:0 0 20px;line-height:1.6}
+  .card{width:100%;max-width:400px;text-align:center}
+  .icon{width:136px;height:136px;display:block;margin:0 auto 26px;border-radius:32px;
+    box-shadow:0 20px 46px rgba(0,0,0,.5)}
   h1{
-    font-size:clamp(52px,17vw,72px);line-height:1.06;margin:0 0 18px;padding-bottom:4px;font-weight:800;letter-spacing:-1px;
-    background:linear-gradient(135deg,#fff 32%,hsl(280 100% 78%));
+    font-size:clamp(44px,14vw,58px);line-height:1.06;margin:0 0 16px;padding-bottom:3px;font-weight:800;letter-spacing:-.5px;
+    background:linear-gradient(135deg,#fff 34%,hsl(280 100% 80%));
     -webkit-background-clip:text;background-clip:text;color:transparent;
   }
-  .lead{font-size:16px;line-height:1.95;color:#cbbde6;margin:0 auto 30px;max-width:300px}
-  .icon{width:168px;height:168px;margin:0 auto 30px;display:block;border-radius:38px;
-    box-shadow:0 18px 44px rgba(0,0,0,.55)}
+  .line{font-size:16.5px;line-height:1.95;color:#cdbfe6;margin:0 auto 34px;max-width:290px}
   .btn{
-    display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:17px 18px;
+    display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:18px 20px;
     border-radius:18px;border:0;background:linear-gradient(135deg,hsl(270 80% 60%),hsl(280 100% 65%));
-    color:#fff;font-size:17px;font-weight:800;text-decoration:none;font-family:inherit;
+    color:#fff;font-size:17.5px;font-weight:800;text-decoration:none;font-family:inherit;
     box-shadow:0 14px 34px hsl(275 85% 55% / .38);
   }
   .btn svg{width:20px;height:20px;flex:0 0 20px}
-  .meta{color:#a99bc4;font-size:12.5px;margin:11px 0 0}
-  .rule{height:1px;background:linear-gradient(90deg,transparent,hsl(270 20% 30%),transparent);margin:26px 0 22px}
-  .steps{text-align:right}
-  .steps h2{font-size:14px;margin:0 0 15px;color:#e4d9ff;font-weight:700;line-height:1.5}
-  .step{display:flex;gap:10px;margin-bottom:14px;align-items:flex-start}
-  .step .n{flex:0 0 22px;height:22px;border-radius:7px;background:hsl(270 40% 22%);color:#d9c9ff;
-    font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}
-  .step p{margin:0;font-size:13px;line-height:1.9;color:#ded3f2}
-  .step b{color:#fff}
-  .android{margin:20px 0 0;color:#7d7191;font-size:11.5px;line-height:1.85;text-align:center}
-  .close{margin:24px 0 0;font-size:13.5px;line-height:1.95;color:#c3b4dd;text-align:center}
+  .note{margin:34px 0 0;font-size:11.5px;line-height:1.85;color:#6f6483}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <p class="kicker">أندرويد · APK</p>
+<div class="card">
+  <img class="icon" src="img/icon.png" alt="لوما" width="136" height="136">
   <h1>لوما</h1>
-  <p class="lead">ريلز، محادثات، وستوريز.<br>تطبيق واحد، بلا تعقيد.</p>
-
-  <img class="icon" src="img/icon.png" alt="أيقونة تطبيق لوما" width="168" height="168">
-
+  <p class="line">ارفع مقاطعك، تابع اللي يعجبك، وتكلّم أصحابك.</p>
   <a class="btn" href="https://github.com/mmdd39767-jpg/luma-download/releases/latest/download/luma-latest.apk" download>
     <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
-    تحميل التطبيق
+    حمّل لوما
   </a>
-  <p class="meta">15 ميجابايت · أندرويد فقط</p>
-
-  <div class="rule"></div>
-
-  <div class="steps">
-    <h2>قبل التثبيت</h2>
-    <div class="step"><span class="n">١</span><p>لو كانت لديك نسخة قديمة من لوما، <b>احذفها أولاً</b>. أول مرة تثبّت فيها؟ تجاوز هذه الخطوة.</p></div>
-    <div class="step"><span class="n">٢</span><p>افتح الملف، واسمح بـ<b>«التثبيت من هذا المصدر»</b>. بيانات حسابك محفوظة على السيرفر.</p></div>
-  </div>
-
-  <p class="android">أندرويد فقط · عند أول تشغيل اضغط «تحديث الآن» ليصل أحدث إصدار</p>
-  <p class="close">لوما تطبيق فيديوهات ومحادثات: ارفع مقاطعك، تابع اللي يعجبك، وتكلّم أصحابك.</p>
+  <p class="note">إذا كانت لديك نسخة قديمة من لوما، احذفها قبل التثبيت.</p>
 </div>
 </body>
 </html>
